@@ -15,8 +15,8 @@ init: false
 ingress: true
 ingress_port: 8099
 ingress_stream: true
-panel_icon: mdi:robot
-panel_title: OpenCode v.2
+panel_icon: mdi:face-agent
+panel_title: Assistant
 ports:
   4096/tcp: null
   4097/tcp: null
